@@ -78,6 +78,7 @@ List of awesome resources about microVM included blogs, videos, projects and etc
 - [KubeFire](https://github.com/innobead/kubefire) - Creates and manages Kubernetes Clusters using Firecracker microVMs.
 - [Hyperlight](https://github.com/hyperlight-dev/hyperlight) - A lightweight Virtual Machine Manager (VMM) designed to be embedded within applications.
 - [firecracker-in-docker](https://github.com/fadams/firecracker-in-docker) - A proof of concept project to run Firecracker MicroVMs inside unprivileged Docker containers.
+- [virtx](https://github.com/brekkylab/virtx) - Run code in disposable Linux microVMs from Python, Node.js or Rust, with no Docker or daemon, host folder mounts and GPU access through Vulkan.
 
 ## SDK
 
