@@ -91,6 +91,7 @@ List of awesome resources about microVM included blogs, videos, projects and etc
 - [architect](https://architect.run/)
 - [CodeSandbox](https://codesandbox.io)
 - [E2B](https://e2b.dev)
+- [Sandscale](https://sandscale.dev)
 - [Fly.io](https://fly.io)
 - [iximiuz Labs](https://labs.iximiuz.com/)
 - [BuildBuddy](https://www.buildbuddy.io/)
