@@ -89,6 +89,7 @@ List of awesome resources about microVM included blogs, videos, projects and etc
 
 - [actuated](https://actuated.com)
 - [architect](https://architect.run/)
+- [ChronoVM](https://chronovm.com)
 - [CodeSandbox](https://codesandbox.io)
 - [E2B](https://e2b.dev)
 - [Fly.io](https://fly.io)
